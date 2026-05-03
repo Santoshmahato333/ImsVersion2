@@ -2,12 +2,10 @@ version=1
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
-# regenerated automatically.
+# regenerated automatically. For more information, see https://aka.ms/lscache
 #
-# To exclude from version control, add *.lscache to your .gitignore file.
-#
-# To disable caching, add the following to your VS Code settings:
-#   "dotnet.projectsystem.enableLanguageServiceCache": false
+# To control where cache files are stored, use the following VS Code setting:
+#   "dotnet.projectsystem.cacheInProjectFolder": true
 
 [project]
 language=C#
@@ -100,7 +98,10 @@ Validators/
  PurchaseOrderValidator.cs
 
 [metadataReferences]
-../../../../../Program Files/dotnet/packs/Microsoft.NETCore.App.Ref/8.0.18/ref/net8.0/
+../
+ InventoryManagement.Domain/obj/Debug/net8.0/ref/InventoryManagement.Domain.dll
+ InventoryManagement.Shared/obj/Debug/net8.0/ref/InventoryManagement.Shared.dll
+<DOTNET>/packs/Microsoft.NETCore.App.Ref/8.0.18/ref/net8.0/
  Microsoft.CSharp.dll
  Microsoft.VisualBasic.Core.dll
  Microsoft.VisualBasic.dll
@@ -264,9 +265,6 @@ Validators/
  System.Xml.XPath.dll
  System.Xml.XPath.XDocument.dll
  WindowsBase.dll
-../
- InventoryManagement.Domain/obj/Debug/net8.0/ref/InventoryManagement.Domain.dll
- InventoryManagement.Shared/obj/Debug/net8.0/ref/InventoryManagement.Shared.dll
 <NUGET>/
  automapper/12.0.1/lib/netstandard2.1/AutoMapper.dll
  fluentvalidation.dependencyinjectionextensions/11.9.0/lib/netstandard2.1/FluentValidation.DependencyInjectionExtensions.dll
@@ -274,17 +272,17 @@ Validators/
  microsoft.extensions.dependencyinjection.abstractions/2.1.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
 
 [analyzerReferences]
-../../../../../Program Files/dotnet/packs/Microsoft.NETCore.App.Ref/8.0.18/analyzers/dotnet/cs/
+<DOTNET>/packs/Microsoft.NETCore.App.Ref/8.0.18/analyzers/dotnet/cs/
  Microsoft.Interop.ComInterfaceGenerator.dll
  Microsoft.Interop.JavaScript.JSImportGenerator.dll
  Microsoft.Interop.LibraryImportGenerator.dll
  Microsoft.Interop.SourceGeneration.dll
  System.Text.Json.SourceGeneration.dll
  System.Text.RegularExpressions.Generator.dll
-../../../../../Program Files/dotnet/sdk/9.0.302/Sdks/Microsoft.NET.Sdk/analyzers/
+<DOTNET>/sdk/9.0.302/Sdks/Microsoft.NET.Sdk/analyzers/
  Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll
  Microsoft.CodeAnalysis.NetAnalyzers.dll
 
 [analyzerConfigFiles]
-../../../../../Program Files/dotnet/sdk/9.0.302/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_8_default.globalconfig
+<DOTNET>/sdk/9.0.302/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_8_default.globalconfig
 obj/Debug/net8.0/InventoryManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
